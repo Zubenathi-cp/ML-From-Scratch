@@ -1,4 +1,4 @@
-# ML-From-Scratch
+# ML-From-Scratch 🤖
 
 > A public learning journal documenting my journey from zero to ML practitioner.
 > Using **FreeCodeCamp** as the primary resource, with hands-on Jupyter Notebooks.
@@ -9,42 +9,50 @@
 
 ---
 
-## Mission
+## 🎯 Mission
 To build a solid foundation in Machine Learning through consistent daily practice, focusing on **understanding concepts** and **writing clean code**.
 
-## Course Source
+## 📚 Course Source
 - **Platform:** freeCodeCamp (YouTube)
-- **Course:** Machine Learning for Everybody – Full Course
-- **Status:** In Progress
+- **Course:** Machine Learning for Everybody – Full Course (Kylie Ying)
+- **Status:** 🔄 In Progress
 
-## Learning Roadmap & Progress
+## 🗺️ Learning Roadmap & Progress
 
 - [x] **Day 1: Introduction**
     - [x] AI vs ML vs DS concepts
-    - [x] Environment setup (Git + Jupyter)
-- [ ] **Phase 1: Foundations**
-    - [ ] Python for Data Science (NumPy, Pandas)
-    - [ ] Statistics & Probability Basics
-- [ ] **Phase 2: Core ML Concepts**
-    - [ ] Supervised vs Unsupervised Learning
-    - [ ] Linear Regression
+    - [x] Environment setup (Git + Jupyter + NumPy/Pandas)
+    - [x] First EDA on Magic dataset
+- [x] **Day 2: Core ML Concepts**
+    - [x] Supervised vs Unsupervised Learning
+    - [x] Intro to Naive Bayes (Bayes' Theorem intuition)
+- [ ] **Phase 2: Core ML Concepts (Continued)**
+    - [ ] Naive Bayes Implementation
+    - [ ] K-Nearest Neighbors (KNN)
     - [ ] Logistic Regression
+    - [ ] Neural Networks
 
 ---
 
-## Daily Learning Log
+## 📅 Daily Learning Log
 
 ### Day 1: 2026-12-17
 - **Topic:** Introduction to Machine Learning
-- **What I did:** Watched the freeCodeCamp intro, set up Jupyter Notebook locally, cloned the repo, and created my first notebook `Day_01_Intro_to_ML.ipynb`.
-- **Key Takeaway:** AI vs ML vs DS: AI is the broad umbrella, ML is a subset, and DS uses ML to extract insights.
+- **What I did:** Watched the freeCodeCamp intro, set up Jupyter locally, created `Day_01_Intro_to_ML.ipynb`, verified NumPy/Pandas/Matplotlib, and made my first scatter plot.
+- **Key Takeaway:** AI is the broad umbrella, ML is a subset that learns from data, and Data Science uses ML to extract insights.
+
+### Day 2: 2026-12-18
+- **Topic:** Supervised vs. Unsupervised Learning + Intro to Naive Bayes
+- **What I did:** Wrote in-depth notes comparing labeled vs. unlabeled learning, explored Naive Bayes intuition, ran a small labeled/unlabeled demo, and checked feature distributions on the Magic dataset.
+- **Key Takeaway:** Supervised learning needs labels; unsupervised discovers structure. Naive Bayes is a fast supervised classifier that assumes feature independence and Gaussian distributions.
 
 ---
 
-## Repository Structure
+## 📂 Repository Structure
 ```text
 ML-From-Scratch/
 ├── Day_01_Intro_to_ML.ipynb
+├── Day_02_Supervised_vs_Unsupervised.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
