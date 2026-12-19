@@ -26,8 +26,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - [x] **Day 2: Core ML Concepts**
     - [x] Supervised vs Unsupervised Learning
     - [x] Intro to Naive Bayes (Bayes' Theorem intuition)
+- [x] **Day 3: Naive Bayes Implementation**
+    - [x] Train/test split (stratified)
+    - [x] GaussianNB training and evaluation
+    - [x] Inspecting learned means/variances
 - [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] Naive Bayes Implementation
     - [ ] K-Nearest Neighbors (KNN)
     - [ ] Logistic Regression
     - [ ] Neural Networks
@@ -46,6 +49,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Wrote in-depth notes comparing labeled vs. unlabeled learning, explored Naive Bayes intuition, ran a small labeled/unlabeled demo, and checked feature distributions on the Magic dataset.
 - **Key Takeaway:** Supervised learning needs labels; unsupervised discovers structure. Naive Bayes is a fast supervised classifier that assumes feature independence and Gaussian distributions.
 
+### Day 3: 2026-12-19
+- **Topic:** Implementing Gaussian Naive Bayes on the Magic dataset
+- **What I did:** Loaded and converted `g`/`h` to `1`/`0`, split data 80/20 with stratification (`X_train, X_test, y_train, y_test`), trained a `GaussianNB` model, evaluated accuracy, classification report, and confusion matrix, then inspected learned means and variances.
+- **Key Takeaway:** GaussianNB only stores feature means and variances per class — that's why it's fast. Achieved ~72–74% accuracy on a first try without scaling.
+
 ---
 
 ## 📂 Repository Structure
@@ -53,6 +61,7 @@ To build a solid foundation in Machine Learning through consistent daily practic
 ML-From-Scratch/
 ├── Day_01_Intro_to_ML.ipynb
 ├── Day_02_Supervised_vs_Unsupervised.ipynb
+├── Day_03_Naive_Bayes_Implementation.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
