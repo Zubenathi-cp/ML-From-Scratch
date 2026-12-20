@@ -30,8 +30,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] Train/test split (stratified)
     - [x] GaussianNB training and evaluation
     - [x] Inspecting learned means/variances
+- [x] **Day 4: K-Nearest Neighbors (KNN)**
+    - [x] KNN intuition and distance metric
+    - [x] Feature scaling with StandardScaler
+    - [x] Testing different K values and evaluating accuracy
 - [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] K-Nearest Neighbors (KNN)
     - [ ] Logistic Regression
     - [ ] Neural Networks
 
@@ -54,6 +57,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Loaded and converted `g`/`h` to `1`/`0`, split data 80/20 with stratification (`X_train, X_test, y_train, y_test`), trained a `GaussianNB` model, evaluated accuracy, classification report, and confusion matrix, then inspected learned means and variances.
 - **Key Takeaway:** GaussianNB only stores feature means and variances per class — that's why it's fast. Achieved ~72–74% accuracy on a first try without scaling.
 
+### Day 4: 2026-12-20
+- **Topic:** K-Nearest Neighbors (KNN) implementation on the Magic dataset
+- **What I did:** Learned KNN intuition (majority vote of K nearest neighbors), standardized features with `StandardScaler`, trained `KNeighborsClassifier` with K=5, tested multiple K values, and compared accuracy with GaussianNB.
+- **Key Takeaway:** KNN is a lazy learner — training is instant but prediction is slow. Feature scaling is essential because distance is sensitive to feature ranges. Accuracy improved over GaussianNB.
+
 ---
 
 ## 📂 Repository Structure
@@ -62,6 +70,7 @@ ML-From-Scratch/
 ├── Day_01_Intro_to_ML.ipynb
 ├── Day_02_Supervised_vs_Unsupervised.ipynb
 ├── Day_03_Naive_Bayes_Implementation.ipynb
+├── Day_04_KNN_Implementation.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
