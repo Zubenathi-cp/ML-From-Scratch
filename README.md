@@ -34,8 +34,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] KNN intuition and distance metric
     - [x] Feature scaling with StandardScaler
     - [x] Testing different K values and evaluating accuracy
+- [x] **Day 5: Logistic Regression**
+    - [x] Sigmoid function and probability output
+    - [x] Training and evaluating LogisticRegression
+    - [x] Inspecting learned weights and predicted probabilities
 - [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] Logistic Regression
     - [ ] Neural Networks
 
 ---
@@ -62,6 +65,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Learned KNN intuition (majority vote of K nearest neighbors), standardized features with `StandardScaler`, trained `KNeighborsClassifier` with K=5, tested multiple K values, and compared accuracy with GaussianNB.
 - **Key Takeaway:** KNN is a lazy learner — training is instant but prediction is slow. Feature scaling is essential because distance is sensitive to feature ranges. Accuracy improved over GaussianNB.
 
+### Day 5: 2026-12-21
+- **Topic:** Logistic Regression on the Magic dataset
+- **What I did:** Learned how the sigmoid function maps linear outputs to probabilities (0–1), trained `LogisticRegression` with scaled features, evaluated accuracy/confusion matrix, inspected learned feature weights, and examined predicted probabilities.
+- **Key Takeaway:** Logistic Regression outputs probabilities and has interpretable weights (positive → gamma, negative → hadron). Accuracy improved significantly over Naive Bayes and is competitive with KNN.
+
 ---
 
 ## 📂 Repository Structure
@@ -71,6 +79,7 @@ ML-From-Scratch/
 ├── Day_02_Supervised_vs_Unsupervised.ipynb
 ├── Day_03_Naive_Bayes_Implementation.ipynb
 ├── Day_04_KNN_Implementation.ipynb
+├── Day_05_Logistic_Regression.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
