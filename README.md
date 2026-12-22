@@ -38,8 +38,12 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] Sigmoid function and probability output
     - [x] Training and evaluating LogisticRegression
     - [x] Inspecting learned weights and predicted probabilities
+- [x] **Day 6: Neural Networks**
+    - [x] Neural network building blocks (neurons, layers, activation)
+    - [x] Built and trained a simple Keras Sequential model
+    - [x] Evaluated accuracy and plotted training history
 - [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] Neural Networks
+    - [ ] Compare all models and start mini project
 
 ---
 
@@ -70,6 +74,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Learned how the sigmoid function maps linear outputs to probabilities (0–1), trained `LogisticRegression` with scaled features, evaluated accuracy/confusion matrix, inspected learned feature weights, and examined predicted probabilities.
 - **Key Takeaway:** Logistic Regression outputs probabilities and has interpretable weights (positive → gamma, negative → hadron). Accuracy improved significantly over Naive Bayes and is competitive with KNN.
 
+### Day 6: 2026-12-22
+- **Topic:** Neural Networks — first TensorFlow/Keras model
+- **What I did:** Learned neural network building blocks, built a 3-layer Sequential model (16 → 8 → 1) with ReLU/sigmoid activations, trained for 20 epochs, evaluated accuracy, and plotted training/validation accuracy and loss.
+- **Key Takeaway:** Neural networks are easy to build with Keras but need tuning. Validation curves help spot overfitting.
+
 ---
 
 ## 📂 Repository Structure
@@ -80,6 +89,7 @@ ML-From-Scratch/
 ├── Day_03_Naive_Bayes_Implementation.ipynb
 ├── Day_04_KNN_Implementation.ipynb
 ├── Day_05_Logistic_Regression.ipynb
+├── Day_06_Neural_Networks.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
