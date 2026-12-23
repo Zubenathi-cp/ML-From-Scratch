@@ -40,10 +40,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] Inspecting learned weights and predicted probabilities
 - [x] **Day 6: Neural Networks**
     - [x] Neural network building blocks (neurons, layers, activation)
-    - [x] Built and trained a simple Keras Sequential model
-    - [x] Evaluated accuracy and plotted training history
+    - [x] Built and trained a 2-hidden-layer MLP with scikit-learn
+    - [x] Evaluated accuracy and plotted the loss curve
 - [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] Compare all models and start mini project
+    - [ ] Compare all models side by side
+    - [ ] Mini end-to-end project
 
 ---
 
@@ -75,9 +76,9 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **Key Takeaway:** Logistic Regression outputs probabilities and has interpretable weights (positive → gamma, negative → hadron). Accuracy improved significantly over Naive Bayes and is competitive with KNN.
 
 ### Day 6: 2026-12-22
-- **Topic:** Neural Networks — first TensorFlow/Keras model
-- **What I did:** Learned neural network building blocks, built a 3-layer Sequential model (16 → 8 → 1) with ReLU/sigmoid activations, trained for 20 epochs, evaluated accuracy, and plotted training/validation accuracy and loss.
-- **Key Takeaway:** Neural networks are easy to build with Keras but need tuning. Validation curves help spot overfitting.
+- **Topic:** Neural Networks — using Scikit-learn's MLPClassifier
+- **What I did:** Learned neural network building blocks, built a 2-hidden-layer MLP (16 → 8 neurons) with ReLU and Adam using scikit-learn, trained for up to 50 epochs, evaluated accuracy, and plotted the loss curve. (Used MLPClassifier instead of TensorFlow due to installation issues.)
+- **Key Takeaway:** Neural networks can be built without heavy frameworks for tabular data. Scikit-learn's MLP gives the same fundamental concepts.
 
 ---
 
