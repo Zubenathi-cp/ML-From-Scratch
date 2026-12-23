@@ -42,9 +42,13 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] Neural network building blocks (neurons, layers, activation)
     - [x] Built and trained a 2-hidden-layer MLP with scikit-learn
     - [x] Evaluated accuracy and plotted the loss curve
-- [ ] **Phase 2: Core ML Concepts (Continued)**
-    - [ ] Compare all models side by side
-    - [ ] Mini end-to-end project
+- [x] **Day 7: Model Comparison**
+    - [x] Trained all 4 models on the same split
+    - [x] Compared accuracy, training time, and prediction time
+    - [x] Visualized results with a bar chart
+- [ ] **Phase 3: Next Steps**
+    - [ ] End-to-end mini project
+    - [ ] Hyperparameter tuning and cross-validation
 
 ---
 
@@ -80,6 +84,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Learned neural network building blocks, built a 2-hidden-layer MLP (16 → 8 neurons) with ReLU and Adam using scikit-learn, trained for up to 50 epochs, evaluated accuracy, and plotted the loss curve. (Used MLPClassifier instead of TensorFlow due to installation issues.)
 - **Key Takeaway:** Neural networks can be built without heavy frameworks for tabular data. Scikit-learn's MLP gives the same fundamental concepts.
 
+### Day 7: 2026-12-23
+- **Topic:** Comparing All Models Side-by-Side
+- **What I did:** Trained Naive Bayes, KNN, Logistic Regression, and MLP Neural Network on the exact same 80/20 stratified split. Measured accuracy, training time, and prediction time for each, and plotted a bar chart comparison.
+- **Key Takeaway:** Fair comparison requires identical splits and scaling. Simpler models are often competitive with neural networks on small tabular datasets, and training/prediction time is an important trade-off.
+
 ---
 
 ## 📂 Repository Structure
@@ -91,6 +100,7 @@ ML-From-Scratch/
 ├── Day_04_KNN_Implementation.ipynb
 ├── Day_05_Logistic_Regression.ipynb
 ├── Day_06_Neural_Networks.ipynb
+├── Day_07_Model_Comparison.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
