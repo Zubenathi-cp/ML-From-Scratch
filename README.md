@@ -46,9 +46,12 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] Trained all 4 models on the same split
     - [x] Compared accuracy, training time, and prediction time
     - [x] Visualized results with a bar chart
+- [x] **Day 8: Cross-Validation & Hyperparameter Tuning**
+    - [x] K-Fold cross-validation setup
+    - [x] Tuning K in KNN using cross-validation
+    - [x] Understanding why validation beats a single test split
 - [ ] **Phase 3: Next Steps**
     - [ ] End-to-end mini project
-    - [ ] Hyperparameter tuning and cross-validation
 
 ---
 
@@ -89,6 +92,13 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Trained Naive Bayes, KNN, Logistic Regression, and MLP Neural Network on the exact same 80/20 stratified split. Measured accuracy, training time, and prediction time for each, and plotted a bar chart comparison.
 - **Key Takeaway:** Fair comparison requires identical splits and scaling. Simpler models are often competitive with neural networks on small tabular datasets, and training/prediction time is an important trade-off.
 
+> 🎄 **Holiday Break:** No study sessions from 2026-12-24 to 2026-12-28 (Christmas holiday). Back on 2026-12-29.
+
+### Day 8: 2026-12-29
+- **Topic:** Cross-Validation and Hyperparameter Tuning
+- **What I did:** Learned why a single train/test split can be misleading, used K-Fold cross-validation to get more reliable accuracy estimates, and tuned K in KNN using cross-validation.
+- **Key Takeaway:** Cross-validation gives a more robust estimate of model performance than a single split and helps pick hyperparameters without overfitting to the test set.
+
 ---
 
 ## 📂 Repository Structure
@@ -101,6 +111,7 @@ ML-From-Scratch/
 ├── Day_05_Logistic_Regression.ipynb
 ├── Day_06_Neural_Networks.ipynb
 ├── Day_07_Model_Comparison.ipynb
+├── Day_08_Cross_Validation.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
