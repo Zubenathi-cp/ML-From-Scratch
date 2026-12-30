@@ -50,8 +50,13 @@ To build a solid foundation in Machine Learning through consistent daily practic
     - [x] K-Fold cross-validation setup
     - [x] Tuning K in KNN using cross-validation
     - [x] Understanding why validation beats a single test split
-- [ ] **Phase 3: Next Steps**
-    - [ ] End-to-end mini project
+- [x] **Day 9: GridSearchCV & Stratified K-Fold**
+    - [x] Automated hyperparameter tuning for KNN, Logistic Regression, MLP
+    - [x] Stratified K-Fold to keep class balance in every fold
+    - [x] Planned the end-to-end mini project
+- [ ] **Phase 3: Mini Project**
+    - [ ] Data audit and feature engineering
+    - [ ] Final model comparison & report
 
 ---
 
@@ -99,6 +104,11 @@ To build a solid foundation in Machine Learning through consistent daily practic
 - **What I did:** Learned why a single train/test split can be misleading, used K-Fold cross-validation to get more reliable accuracy estimates, and tuned K in KNN using cross-validation.
 - **Key Takeaway:** Cross-validation gives a more robust estimate of model performance than a single split and helps pick hyperparameters without overfitting to the test set.
 
+### Day 9: 2026-12-30
+- **Topic:** GridSearchCV, Stratified K-Fold & Mini Project Plan
+- **What I did:** Used `GridSearchCV` with `StratifiedKFold` to automatically tune KNN, Logistic Regression, and MLP Neural Network. Evaluated the best estimators on the untouched test set and planned the end-to-end mini project.
+- **Key Takeaway:** `GridSearchCV` automates hyperparameter tuning across full parameter grids using stratified folds. Tuning must happen on the training set only; the test set is reserved for the final evaluation.
+
 ---
 
 ## 📂 Repository Structure
@@ -112,6 +122,7 @@ ML-From-Scratch/
 ├── Day_06_Neural_Networks.ipynb
 ├── Day_07_Model_Comparison.ipynb
 ├── Day_08_Cross_Validation.ipynb
+├── Day_09_GridSearch_and_StratifiedKFold.ipynb
 ├── magic04.data
 ├── magic04.names
 ├── README.md
